@@ -10,9 +10,3 @@ We help established companies rethink how they work. Take the report someone put
 Before we automate it, we ask who uses the report and what decisions they make with it. Sometimes the team needs a better way to collect the numbers. Sometimes they can stop making the report altogether.
 
 We work alongside the team until they can manage the new process without us.
-
-### One website, two readers
-
-Our website serves the same information in two formats. You can [read the homepage](https://loimi.systems/) or [get the Markdown version](https://loimi.systems/index.md) for an AI agent. [Here's how we built it](https://loimi.systems/blog/websites-for-the-ai-age/).
-
-[How we work](https://loimi.systems/#how-it-works) · [LinkedIn](https://www.linkedin.com/company/loimi-systems) · [hello@loimi.systems](mailto:hello@loimi.systems)
